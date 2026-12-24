@@ -40,5 +40,3 @@ Learning Outcomes
 - Used aggregate functions to calculate order counts and revenue.
 - Analysed customer purchasing behaviour and product performance.
 - Improved my understanding of SQL-based data analysis.
-- Analysed customer purchasing behaviour and product performance.
-- Improved my understanding of SQL-based data analysis.
